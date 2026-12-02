@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep.dev | AI & Data Science Student</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= NAVIGATION BAR ================= -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Deep.dev</a>
+            <nav aria-label="Primary Navigation">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#achievements">Achievements</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ================= HERO SECTION ================= -->
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <!-- Profile image placed on right on desktop via row-reverse; stacked below text on mobile -->
+                <div class="hero-image">
+                    <div class="avatar-placeholder">
+                        <img src="profile.png" alt="Deep Kumar Profile Picture">
+                    </div>
+                </div>
+
+                <!-- Hero text -->
+                <div class="hero-text">
+                    <p class="greeting">Hello World, I am</p>
+                    <h1>Deep Kumar<span class="blinking-cursor">_</span></h1>
+                    <h2 class="subtitle"><span class="role-highlight">BCA AI &amp; Data Science Student</span></h2>
+                    <p class="hero-desc">Currently studying at K.R. Mangalam University. I love coding, building AI models, and turning creative ideas into real-world tech projects.</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Let's Connect</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= WELCOME CARDS ================= -->
+        <section class="welcome-cards container">
+            <div class="card-grid">
+                <div class="card">
+                    <div class="icon">🎓</div>
+                    <h3>My Story</h3>
+                    <p>Discover my education, interests, and tech journey.</p>
+                    <a href="#about" class="btn-small">Know Me</a>
+                </div>
+                <div class="card">
+                    <div class="icon">💻</div>
+                    <h3>My Work</h3>
+                    <p>Explore AI systems, data pipelines, and web projects.</p>
+                    <a href="#projects" class="btn-small">Explore</a>
+                </div>
+                <div class="card">
+                    <div class="icon">🏆</div>
+                    <h3>Milestones</h3>
+                    <p>See my hackathons, workshops, and achievements.</p>
+                    <a href="#achievements" class="btn-small">View More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= ABOUT ME ================= -->
+        <section id="about" class="about container">
+            <h2>About Me 👋</h2>
+            <p class="subtitle">Get to know the person behind the projects.</p>
+
+            <div class="about-grid">
+                <div class="quick-facts card">
+                    <h3>Quick Facts</h3>
+                    <ul>
+                        <li>🎓 <strong>Degree:</strong> BCA AI &amp; Data Science</li>
+                        <li>🏫 <strong>University:</strong> K.R. Mangalam University</li>
+                        <li>📍 <strong>Location:</strong> Delhi, India</li>
+                        <li>💡 <strong>Interest:</strong> AI, RAG Systems, LLMs</li>
+                        <li>🚀 <strong>Dream:</strong> Build impactful AI solutions</li>
+                    </ul>
+                </div>
+
+                <div class="about-text card">
+                    <h3>My Story</h3>
+                    <p>Hi! I'm Deep Kumar from Delhi, India. I completed my Class 12 from New Delhi Public School, Vikaspuri, and I am currently pursuing a BCA in Artificial Intelligence and Data Science at K.R. Mangalam University (KRMU).</p>
+                    <p>I am deeply passionate about AI, LLMs, and Data Science. I believe that every mistake is an opportunity to learn, and my goal is to build technology that solves real-world problems.</p>
+
+                    <h3>My Hobbies</h3>
+                    <ul class="hobbies-list">
+                        <li>🧊 Solving Rubik's Cube</li>
+                        <li>🏋️ Strength Training / Gym</li>
+                        <li>🎮 Gaming</li>
+                        <li>💻 Coding</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SKILLS ================= -->
+        <section id="skills" class="skills container">
+            <h2>My Skills &amp; Tools 🚀</h2>
+            <p class="subtitle">Technologies and tools I use to build projects.</p>
+
+            <div class="card-grid">
+                <div class="card skill-card">
+                    <div class="icon">🐍</div>
+                    <h3>Programming &amp; Data</h3>
+                    <p>Python, Pandas, SQLite</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 85%;"></div>
+                    </div>
+                    <span class="progress-text">Advanced</span>
+                </div>
+
+                <div class="card skill-card">
+                    <div class="icon">🤖</div>
+                    <h3>AI &amp; LLMs</h3>
+                    <p>RAG systems, LangChain, Groq, Claude</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 75%;"></div>
+                    </div>
+                    <span class="progress-text">Proficient</span>
+                </div>
+
+                <div class="card skill-card">
+                    <div class="icon">🌐</div>
+                    <h3>Web Development</h3>
+                    <p>HTML, CSS</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 70%;"></div>
+                    </div>
+                    <span class="progress-text">Growing</span>
+                </div>
+
+                <div class="card skill-card">
+                    <div class="icon">🛠️</div>
+                    <h3>Workflow &amp; Tools</h3>
+                    <p>Git/GitHub, VS Code, Google Colab, Kaggle</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 80%;"></div>
+                    </div>
+                    <span class="progress-text">Daily Use</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PROJECTS ================= -->
+        <section id="projects" class="projects container">
+            <h2>My Projects 💻</h2>
+            <p class="subtitle">Every project is a new opportunity to learn.</p>
+
+            <div class="card-grid">
+                <div class="card">
+                    <span class="project-badge">AI APPLICATION</span>
+                    <div class="icon">🛡️</div>
+                    <h3>HerGuard</h3>
+                    <p>An AI-powered women's safety web/mobile application featuring voice distress alerts and real-time live location sharing.</p>
+                    <div class="tags">
+                        <span class="tag">AI</span>
+                        <span class="tag">Web Dev</span>
+                        <span class="tag">Mobile</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <span class="project-badge">HACKATHON PROJECT</span>
+                    <div class="icon">💳</div>
+                    <h3>Financial Fraud Detection Pipeline</h3>
+                    <p>Built collaboratively with team <strong>Ctrl Alt Defeat</strong> during the DEEP DATA HACK 3.0 hackathon.</p>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Data Science</span>
+                        <span class="tag">Teamwork</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= ACHIEVEMENTS ================= -->
+        <section id="achievements" class="achievements container">
+            <h2>Achievements &amp; Milestones 🏆</h2>
+            <p class="subtitle">Celebrating the progress I make along the way.</p>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <h3>🤖 Gen AI &amp; RAG Systems Workshops</h3>
+                        <p>Attended specialized workshops focusing on Generative AI and Retrieval-Augmented Generation systems.</p>
+                        <small>Workshop</small>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <h3>💻 DEEP DATA HACK 3.0</h3>
+                        <p>Participated in a competitive data hackathon, building a financial fraud detection pipeline with team Ctrl Alt Defeat.</p>
+                        <small>Hackathon</small>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <h3>💡 Ideathon Participant</h3>
+                        <p>Participated in an ideathon, collaborating to pitch innovative tech solutions.</p>
+                        <small>Competition</small>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <h3>🏃 Indian Air Force Day Marathon</h3>
+                        <p>Successfully participated in the marathon, demonstrating endurance and fitness.</p>
+                        <small>Event</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+        <section id="contact" class="contact container">
+            <h2>Let's Connect! 💌</h2>
+            <p class="subtitle">Have an idea or want to talk about tech? Say hello!</p>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <ul>
+                        <li>📍 Delhi, India</li>
+                        <li>🏫 K.R. Mangalam University</li>
+                        <li>💡 Open to AI &amp; Data Science projects</li>
+                    </ul>
+                    <p>I enjoy meeting people who love learning, building, and sharing ideas.</p>
+                </div>
+
+                <div class="contact-form card">
+                    <h3>Send a Message</h3>
+                    <form action="#">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                    <p class="form-note">Static portfolio form layout for Lab 3 submission.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <h2>Deep.dev</h2>
+                <p>Turning ideas into reality.</p>
+            </div>
+            <div class="footer-center">
+                <p>Made with ❤️ using HTML &amp; CSS | © 2026</p>
+            </div>
+            <div class="footer-right">
+                <a href="#" class="back-to-top">Back to Top ↑</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
